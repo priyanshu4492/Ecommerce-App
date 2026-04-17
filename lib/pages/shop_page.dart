@@ -1,11 +1,16 @@
-import 'package:ecomerceapp/pages/components/my_drawer.dart';
+import 'package:ecomerceapp/components/my_drawer.dart';
+import 'package:ecomerceapp/components/my_product_tile.dart';
+import 'package:ecomerceapp/models/shop.dart';
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
 
 class ShopPage extends StatelessWidget {
   const ShopPage({super.key});
 
   @override
   Widget build(BuildContext context) {
+    //acces products in shop
+    final products = context.watch<Shop>().shop;
     return Scaffold(
       appBar: AppBar(
         backgroundColor: Colors.transparent,
@@ -14,7 +19,35 @@ class ShopPage extends StatelessWidget {
 
         title: Text("Shop Page"),
       ),
-      drawer: MyDrawer()
+      drawer: MyDrawer(),
+      backgroundColor: Theme.of(context).colorScheme.background,
+      body: ListView(
+        children: [
+
+          const SizedBox(height: 25,),
+          //shop subtitle
+          Center(child: Text("pick from a selected list of premium products",style: TextStyle(
+            color: Theme.of(context).colorScheme.inversePrimary,
+          ),)),
+
+          //product list
+          SizedBox(
+            height: 550,
+            child: ListView.builder(
+              itemCount: products.length,
+              scrollDirection: Axis.horizontal,
+              padding: EdgeInsets.all(15),
+              itemBuilder: (context, index) {
+                //get each individual product from shop
+                final product = products[index];
+
+                //return as a product tile ui
+                return MyProductTile(product: product);
+              },
+            ),
+          ),
+        ],
+      ),
     );
   }
 }

@@ -1,4 +1,4 @@
-import 'package:ecomerceapp/pages/components/my_buttons.dart';
+import 'package:ecomerceapp/components/my_buttons.dart';
 import 'package:flutter/material.dart';
 
 class IntroPage extends StatelessWidget {

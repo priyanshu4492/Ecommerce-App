@@ -1,4 +1,4 @@
-import 'package:ecomerceapp/pages/components/my_list_tile.dart';
+import 'package:ecomerceapp/components/my_list_tile.dart';
 import 'package:flutter/material.dart';
 
 class MyDrawer extends StatelessWidget {
@@ -31,12 +31,28 @@ class MyDrawer extends StatelessWidget {
                 onTap: () => Navigator.pop(context),
                 text: "Shop",
               ),
-              MyListTile(icon: Icons.shopping_cart, onTap: () {}, text: "Cart"),
+              MyListTile(
+                icon: Icons.shopping_cart,
+                onTap: () {
+                  Navigator.pop(context);
+
+                  Navigator.pushNamed(context, '/cart_page');
+                },
+                text: "Cart",
+              ),
             ],
           ),
           Padding(
             padding: const EdgeInsets.only(bottom: 25.0),
-            child: MyListTile(icon: Icons.logout, onTap: () {}, text: "Logout"),
+            child: MyListTile(
+              icon: Icons.logout,
+              onTap: () => Navigator.pushNamedAndRemoveUntil(
+                context,
+                'intro_page',
+                (Route) => false,
+              ),
+              text: "Exit",
+            ),
           ),
 
           //cart tile
