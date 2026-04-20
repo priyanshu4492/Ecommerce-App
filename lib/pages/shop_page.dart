@@ -18,17 +18,27 @@ class ShopPage extends StatelessWidget {
         foregroundColor: Theme.of(context).colorScheme.inversePrimary,
 
         title: Text("Shop Page"),
+        actions: [
+          IconButton(
+            onPressed: () => Navigator.pushNamed(context, '/cart_page'),
+            icon: Icon(Icons.shopping_cart_outlined),
+          ),
+        ],
       ),
       drawer: MyDrawer(),
       backgroundColor: Theme.of(context).colorScheme.background,
       body: ListView(
         children: [
-
-          const SizedBox(height: 25,),
+          const SizedBox(height: 25),
           //shop subtitle
-          Center(child: Text("pick from a selected list of premium products",style: TextStyle(
-            color: Theme.of(context).colorScheme.inversePrimary,
-          ),)),
+          Center(
+            child: Text(
+              "pick from a selected list of premium products",
+              style: TextStyle(
+                color: Theme.of(context).colorScheme.inversePrimary,
+              ),
+            ),
+          ),
 
           //product list
           SizedBox(
