@@ -17,7 +17,7 @@ class ShopPage extends StatelessWidget {
         elevation: 0,
         foregroundColor: Theme.of(context).colorScheme.inversePrimary,
 
-        title: Text("Shop Page"),
+        title: Center(child: Image.asset('assets/shopAPP/logo2.png',height: 200,)),
         actions: [
           IconButton(
             onPressed: () => Navigator.pushNamed(context, '/cart_page'),
@@ -56,6 +56,9 @@ class ShopPage extends StatelessWidget {
               },
             ),
           ),
+
+          //bac image
+          
         ],
       ),
     );

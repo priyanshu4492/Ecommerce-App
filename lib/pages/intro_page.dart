@@ -13,17 +13,13 @@ class IntroPage extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             //logo
-            Icon(
-              Icons.shopping_bag,
-              size: 72,
-              color: Theme.of(context).colorScheme.inversePrimary,
-            ),
-            const SizedBox(height: 25),
+           Image.asset('assets/shopAPP/logo3.png'),
+           
         
             //title
             const Text(
-              "Minimal Shop",
-              style: TextStyle(fontWeight: FontWeight.bold, fontSize: 24),
+              "QUICKART",
+              style: TextStyle(fontWeight: FontWeight.bold, fontSize: 44,color: Colors.deepOrangeAccent),
             ),
         
             const SizedBox(height: 10),
@@ -31,12 +27,12 @@ class IntroPage extends StatelessWidget {
             Text(
               "Premium Quality Products",
               style: TextStyle(
-                color: Theme.of(context).colorScheme.inversePrimary,
+                color: Colors.white
               ),
             ),
             const SizedBox(height: 25,),
             //button
-            MyButtons(onTap: ()=> Navigator.pushNamed(context, '/shop_page'), child: Icon(Icons.arrow_forward)),
+            MyButtons(onTap: ()=> Navigator.pushNamed(context, '/shop_page'), child: Icon(Icons.arrow_forward,size: 30,)),
           ],
         ),
       ),

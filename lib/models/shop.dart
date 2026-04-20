@@ -6,67 +6,67 @@ class Shop extends ChangeNotifier {
   final List<Product> _shop = [
     //product1
     Product(
-      description: ' item description',
-      name: "product 1",
-      price: 99.99,
-      imagePath: 'assets/shopApp/bottle.jpg',
+      description: ' Milton drink better with better product and make youreself healthy',
+      name: "Milton Bottles",
+      price: 1.99,
+      imagePath: 'assets/shopAPP/bottle2.jpg',
     ),
     //product2
     Product(
-      description: ' item description',
-      name: "product 2",
-      price: 99.99,
-      imagePath: 'assets/shopApp/bottle.jpg',
+      description: 'Brings the movie environment to your ears LIMITES EDITION',
+      name: "Realme Buds 2 ",
+      price: 10.99,
+      imagePath: 'assets/shopAPP/buds.jpg',
     ),
     //product3
     Product(
-      description: ' item description',
-      name: "product 3",
-      price: 99.99,
-      imagePath: 'assets/shopApp/bottle.jpg',
+      description: 'Nexon Cycles chase your dreams as faster as you can with Nexon',
+      name: "Nexon Cycle",
+      price: 40.99,
+      imagePath: 'assets/shopAPP/cycle.jpg',
     ),
     //product4
     Product(
-      description: ' item description',
-      name: "product 4",
-      price: 99.99,
-      imagePath: 'assets/shopApp/bottle.jpg',
+      description: 'boats Headsets easy comfortable with great audio quality ',
+      name: "Headsets",
+      price: 15.99,
+      imagePath: 'assets/shopAPP/music.jpg',
     ),
     //product5
     Product(
-      description: ' item description',
-      name: "product 5",
+      description: 'Sonata Watch builds in perfection with love ',
+      name: "Sonata Watch",
       price: 99.99,
-      imagePath: 'assets/shopApp/bottle.jpg',
+      imagePath: 'assets/shopAPP/watch.jpg',
     ),
     //product6
     Product(
-      description: ' item description',
-      name: "product 6",
-      price: 99.99,
-      imagePath: 'assets/shopApp/bottle.jpg',
+      description: '  Nexon Cycles chase your dreams as faster as you can with Nexon',
+      name: "Nexon Cycles",
+      price: 30.99,
+      imagePath: 'assets/shopAPP/cycle.jpg',
     ),
     //product7
     Product(
-      description: ' item description',
-      name: "product 7",
-      price: 99.99,
-      imagePath: 'assets/shopApp/bottle.jpg',
+      description: ' Milton drink better with better product and make youreself healthy',
+      name: "MiltonBottles",
+      price: 1.99,
+      imagePath: 'assets/shopAPP/bottle2.jpg',
     ),
     //product8
-    Product(
-      description: ' item description',
-      name: "product 8",
+     Product(
+      description: 'Sonata Watch builds in perfection with love ',
+      name: "Sonata Watch",
       price: 99.99,
-      imagePath: 'assets/shopApp/bottle.jpg',
+      imagePath: 'assets/shopAPP/watch.jpg',
     ),
-    //product9
-    Product(
-      description: ' item description',
-      name: "product 9",
-      price: 99.99,
-      imagePath: 'assets/shopApp/bottle.jpg',
+     Product(
+      description: 'Nexon Cycles chase your dreams as faster as you can with Nexon',
+      name: "Nexon Cycle",
+      price: 40.99,
+      imagePath: 'assets/shopAPP/cycle.jpg',
     ),
+    
   ];
 
   //user cart

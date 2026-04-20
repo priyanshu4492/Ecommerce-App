@@ -11,8 +11,22 @@ class MyButtons extends StatelessWidget {
       onTap: onTap,
       child: Container(
         decoration: BoxDecoration(
-          color: Theme.of(context).colorScheme.primary,
+        
           borderRadius: BorderRadius.circular(12),
+          boxShadow: [
+            BoxShadow(
+              offset: Offset(-5, -5),
+              blurRadius: 3,
+              spreadRadius: 2,
+              color: Colors.white,
+            ),
+             BoxShadow(
+              offset: Offset(5, 5),
+              blurRadius: 3,
+              spreadRadius: 2,
+              color: Colors.grey.shade100,
+            ),
+          ]
         ),
         padding: EdgeInsets.all(25),
         child: child),

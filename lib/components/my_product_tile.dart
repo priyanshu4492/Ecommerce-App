@@ -11,8 +11,10 @@ class MyProductTile extends StatelessWidget {
   void addToCart(BuildContext context) {
     //show a dialog box to ask user to confirm to add to cart
     showDialog(
+      
       context: context,
       builder: (context) => AlertDialog(
+        backgroundColor: Colors.grey[200],
         content: Text("Add this item to your car?"),
         actions: [
           //cancel button
@@ -63,8 +65,8 @@ class MyProductTile extends StatelessWidget {
                     borderRadius: BorderRadius.circular(12),
                   ),
                   width: double.infinity,
-                  padding: EdgeInsets.all(25),
-                  child:Image.asset(product.imagePath),
+                  padding: EdgeInsets.all(0),
+                  child:Image.asset(product.imagePath,height: 150,width: double.infinity,fit: BoxFit.cover,),
                 ),
               ),
               SizedBox(height: 25),
@@ -78,7 +80,7 @@ class MyProductTile extends StatelessWidget {
               Text(
                 product.description,
                 style: TextStyle(
-                  color: Theme.of(context).colorScheme.inversePrimary,
+                  color: Theme.of(context).colorScheme.secondary,
                 ),
               ),
             ],
@@ -87,16 +89,33 @@ class MyProductTile extends StatelessWidget {
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
-              Text('\$' + product.price.toStringAsFixed(2)),
+              Text('\$' + product.price.toStringAsFixed(2),style: TextStyle(
+                color: Colors.orange,
+                fontSize: 20
+              ),),
               // as to cart button
               Container(
                 decoration: BoxDecoration(
-                  color: Theme.of(context).colorScheme.secondary,
+                  color: Theme.of(context).colorScheme.onPrimaryFixed,
                   borderRadius: BorderRadius.circular(12),
+                  boxShadow: [
+                    BoxShadow(
+                      offset: Offset(4, 4),
+                      blurRadius: 1,
+                      spreadRadius: 3,
+                      color: Colors.deepOrange.shade400,
+                    ),
+                     BoxShadow(
+                      offset: Offset(-4, -4),
+                      blurRadius: 1,
+                      spreadRadius: 3,
+                      color: Colors.deepOrange.shade100,
+                    ),
+                  ]
                 ),
                 child: IconButton(
                   onPressed: () => addToCart(context),
-                  icon: Icon(Icons.add),
+                  icon: Icon(Icons.add,),
                 ),
               ),
             ],

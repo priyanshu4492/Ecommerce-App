@@ -16,11 +16,7 @@ class MyDrawer extends StatelessWidget {
               //drawer header : logo
               DrawerHeader(
                 child: Center(
-                  child: Icon(
-                    Icons.shopping_bag,
-                    size: 72,
-                    color: Theme.of(context).colorScheme.inversePrimary,
-                  ),
+                  child: Image.asset('assets/shopAPP/logo2.png', height: 200),
                 ),
               ),
 

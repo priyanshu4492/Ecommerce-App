@@ -2,9 +2,10 @@ import 'package:flutter/material.dart';
 
 ThemeData lightMode = ThemeData(
   colorScheme: ColorScheme.light(
-    background: Colors.grey.shade300,
-    primary: Colors.grey.shade200,
-    secondary: Colors.white,
-    inversePrimary: Colors.grey.shade700,
+    background: Colors.grey.shade600,
+    primary: Colors.white,
+    secondary: Colors.grey.shade900,
+    inversePrimary: Colors.white,
+    onPrimaryFixed: Colors.deepOrange[400]
   ),
 );

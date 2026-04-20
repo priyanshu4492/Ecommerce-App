@@ -55,12 +55,15 @@ flutter:
   uses-material-design: true
 
   assets:
-    - assets/shopApp/bottle.jpg
-    - assets/shopApp/buds.jpg
-    - assets/shopApp/cycle.jpg
-    - assets/shopApp/music.jpg
-    - assets/shopApp/watch.jpg
-    - assets/shopApp/bottle2.jpg
+    - assets/shopAPP/bottle.jpg
+    - assets/shopAPP/buds.jpg
+    - assets/shopAPP/cycle.jpg
+    - assets/shopAPP/music.jpg
+    - assets/shopAPP/watch.jpg
+    - assets/shopAPP/bottle2.jpg
+    - assets/shopAPP/logo2.png
+    - assets/shopAPP/logo3.png
+    - assets/shopAPP/bac.png
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
