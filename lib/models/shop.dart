@@ -6,7 +6,8 @@ class Shop extends ChangeNotifier {
   final List<Product> _shop = [
     //product1
     Product(
-      description: ' Milton drink better with better product and make youreself healthy',
+      description:
+          ' Milton drink better with better product and make youreself healthy',
       name: "Milton Bottles",
       price: 1.99,
       imagePath: 'assets/shopAPP/bottle2.jpg',
@@ -20,7 +21,8 @@ class Shop extends ChangeNotifier {
     ),
     //product3
     Product(
-      description: 'Nexon Cycles chase your dreams as faster as you can with Nexon',
+      description:
+          'Nexon Cycles chase your dreams as faster as you can with Nexon',
       name: "Nexon Cycle",
       price: 40.99,
       imagePath: 'assets/shopAPP/cycle.jpg',
@@ -41,32 +43,41 @@ class Shop extends ChangeNotifier {
     ),
     //product6
     Product(
-      description: '  Nexon Cycles chase your dreams as faster as you can with Nexon',
+      description:
+          '  Nexon Cycles chase your dreams as faster as you can with Nexon',
       name: "Nexon Cycles",
       price: 30.99,
       imagePath: 'assets/shopAPP/cycle.jpg',
     ),
     //product7
     Product(
-      description: ' Milton drink better with better product and make youreself healthy',
+      description:
+          ' Milton drink better with better product and make youreself healthy',
       name: "MiltonBottles",
       price: 1.99,
       imagePath: 'assets/shopAPP/bottle2.jpg',
     ),
     //product8
-     Product(
+    Product(
       description: 'Sonata Watch builds in perfection with love ',
       name: "Sonata Watch",
       price: 99.99,
       imagePath: 'assets/shopAPP/watch.jpg',
     ),
-     Product(
-      description: 'Nexon Cycles chase your dreams as faster as you can with Nexon',
+    Product(
+      description:
+          'Nexon Cycles chase your dreams as faster as you can with Nexon',
       name: "Nexon Cycle",
       price: 40.99,
       imagePath: 'assets/shopAPP/cycle.jpg',
     ),
-    
+  ];
+
+  //ads section
+  final List<String> ads = [
+    "assets/images/ad1.png",
+    "assets/images/ad2.png",
+    "assets/images/ad3.png",
   ];
 
   //user cart

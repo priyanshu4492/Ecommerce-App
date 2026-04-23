@@ -46,7 +46,7 @@ class CartPage extends StatelessWidget {
         foregroundColor: Theme.of(context).colorScheme.inversePrimary,
         title: Padding(
           padding: const EdgeInsets.only(right: 40),
-          child: Center(child: Text("CART")),
+          child: Center(child: Text("My Cart")),
         ),
       ),
       backgroundColor: Theme.of(context).colorScheme.background,
@@ -68,16 +68,26 @@ class CartPage extends StatelessWidget {
                     height: 100,
                     width: double.infinity,
                     decoration: BoxDecoration(
-                      color: Theme.of(context).colorScheme.inversePrimary,
+                      color: Colors.grey,
                       borderRadius: BorderRadius.circular(12),
                     ),
 
                     child: ListTile(
+                      leading: ClipRRect(
+                        borderRadius: BorderRadius.circular(8),
+                        child: Image.asset(
+                          item.imagePath,
+                          height: 60,
+                          width: 60,
+                          fit: BoxFit.cover,
+                        ),
+                      ),
                       title: Text(item.name),
                       subtitle: Text(
                         item.price.toString(),
                         style: TextStyle(color: Colors.orangeAccent),
                       ),
+
                       trailing: IconButton(
                         onPressed: () => removeItemFromCart(context, item),
                         icon: Container(
@@ -108,6 +118,29 @@ class CartPage extends StatelessWidget {
                 );
               },
             ),
+          ),
+
+          Stack(
+            children: [
+              Padding(
+                padding: const EdgeInsets.only(bottom: 30,top: 10),
+                child: Container(
+                  height: 50,
+                  width: 140,
+                  decoration: BoxDecoration(
+                    borderRadius: BorderRadius.circular(12),
+                    color: Colors.orangeAccent,
+                  ),
+                  child: TextButton(
+                    onPressed: () {},
+                    child: Text(
+                      "Place order",
+                      style: TextStyle(color: Colors.black),
+                    ),
+                  ),
+                ),
+              ),
+            ],
           ),
         ],
       ),

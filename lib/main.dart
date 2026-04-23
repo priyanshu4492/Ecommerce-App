@@ -23,7 +23,7 @@ class MyApp extends StatelessWidget {
       theme: lightMode,
       routes: {
         '/intro_page': (context) => const IntroPage(),
-        '/shop_page': (context) => const ShopPage(),
+        '/shop_page': (context) =>  ShopPage(),
         '/cart_page': (context) => const CartPage(),
       },
     );

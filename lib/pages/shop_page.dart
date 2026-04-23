@@ -5,7 +5,13 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 class ShopPage extends StatelessWidget {
-  const ShopPage({super.key});
+  ShopPage({super.key});
+  final List<String> ads = [
+    "assets/shopAPP/1.png",
+    "assets/shopAPP/2.png",
+    "assets/shopAPP/3.png",
+    "assets/shopAPP/4.png",
+  ];
 
   @override
   Widget build(BuildContext context) {
@@ -17,7 +23,9 @@ class ShopPage extends StatelessWidget {
         elevation: 0,
         foregroundColor: Theme.of(context).colorScheme.inversePrimary,
 
-        title: Center(child: Image.asset('assets/shopAPP/logo2.png',height: 200,)),
+        title: Center(
+          child: Image.asset('assets/shopAPP/logo2.png', height: 200),
+        ),
         actions: [
           IconButton(
             onPressed: () => Navigator.pushNamed(context, '/cart_page'),
@@ -25,6 +33,9 @@ class ShopPage extends StatelessWidget {
           ),
         ],
       ),
+
+  
+
       drawer: MyDrawer(),
       backgroundColor: Theme.of(context).colorScheme.background,
       body: ListView(
@@ -56,9 +67,33 @@ class ShopPage extends StatelessWidget {
               },
             ),
           ),
+          SizedBox(height: 15),
+          // adds image
+          Padding(
+            padding: const EdgeInsets.all(12.0),
+            child: SizedBox(
+              height: 160,
+              child: ListView.builder(
+                scrollDirection: Axis.horizontal,
+                itemCount: ads.length,
+                itemBuilder: (context, index) {
+                  return Container(
+                    width: 300,
+                    margin: EdgeInsets.symmetric(horizontal: 10),
+                    decoration: BoxDecoration(                     
+                      borderRadius: BorderRadius.circular(20),
+                      image: DecorationImage(
+                        image: AssetImage(ads[index]),
+                        fit: BoxFit.cover,
+                      ),
+                    ),
+                  );
+                },
+              ),
+            ),
+          ),
+        
 
-          //bac image
-          
         ],
       ),
     );
